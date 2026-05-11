@@ -202,7 +202,7 @@ chọn ngôn ngữ
   
 - Username: admin
 
-- Password: Admin@123456
+- Password: Hoc@02062004
   
 - Your Email: luongvanhoc@gmail.com
   
@@ -319,7 +319,6 @@ B4: Điền thông tin route Tại cửa sổ Add published application, điền
 
 - Subdomain: blog
 - Domain: luongvanhoc.io.vn
-- Path: để trống hoặc nhập /
 - Service URL: http://wordpress:80
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/40244af1-3ed0-4ebc-a056-67736c1171e8" />
@@ -327,139 +326,84 @@ B4: Điền thông tin route Tại cửa sổ Add published application, điền
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/efbfb869-3ad1-4fca-bed5-0038a1df74eb" />
 
 
-### 9.6. Chạy tunnel
-```bash
-cloudflared tunnel run wordpress-tunnel
+## 10. Kiểm tra truy cập website
+Sau khi thêm route, chờ Cloudflare cập nhật DNS vài phút rồi truy cập:
+
+```
+https://blog.luongvanhoc.io.vn
 ```
 
-Nếu muốn chạy nền như service:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6bdacce0-9381-4c51-8f5d-ac3c377e32a6" />
 
-```bash
-sudo cloudflared service install
-sudo systemctl enable cloudflared
-sudo systemctl start cloudflared
-```
+Chọn ngôn ngữ
 
----
+Điền
 
-## 10. Tạo bài viết thứ nhất: Giới thiệu bản thân
+- Site Title: Website cá nhân của Học
+- Username: admin
+- Password: Hoc@02062004
+- Email: luonghoc2604@gmail.com
 
-### Gợi ý tiêu đề
-**Giới thiệu bản thân - Sinh viên TNUT**
+Bấm Install WordPress
 
-### Nội dung nên có:
-- Họ tên
-- MSSV
-- Lớp
-- Khoa
-- Ngành học
-- Sở thích
-- Mục tiêu học tập
-- Ảnh cá nhân
-- Có thể chèn thêm video hoặc âm thanh
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/44ab2586-6dae-405a-9549-1335ec4a5fd4" />
 
-### Gợi ý nội dung mẫu
-> Xin chào, mình là một sinh viên của Trường Đại học Kỹ thuật Công nghiệp Thái Nguyên (TNUT).  
-> Mình đang học ngành Kỹ thuật máy tính.  
-> Trong thời gian học tập, mình yêu thích các môn liên quan đến lập trình, phần cứng máy tính và mạng máy tính.  
-> Ngoài giờ học, mình thích nghe nhạc, tìm hiểu công nghệ và thực hành với hệ điều hành Linux, Docker, và máy chủ ảo.  
-> Mục tiêu của mình là học tốt chuyên ngành và tích lũy thêm nhiều kỹ năng thực tế để phục vụ công việc sau này.
 
----
+Giao diện sau khi đăng nhập
 
-## 11. Tạo bài viết thứ hai: Giới thiệu ngành học yêu thích
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/07ae5125-882a-4922-a4f6-d81acb3aa047" />
 
-### Gợi ý tiêu đề
-**Ngành Kỹ thuật máy tính tại TNUT**
-
-### Nội dung nên có:
-- Giới thiệu ngành học
-- Lý do yêu thích
-- Các môn học liên quan
-- Cơ hội nghề nghiệp
-- Ảnh, video minh họa
-
-### Gợi ý nội dung mẫu
-> Ngành Kỹ thuật máy tính là ngành học kết hợp giữa phần cứng và phần mềm.  
-> Đây là ngành học phù hợp với những bạn yêu thích máy tính, vi điều khiển, hệ thống nhúng và lập trình.  
-> Tại TNUT, sinh viên được học các kiến thức nền tảng về điện tử, lập trình, hệ điều hành và mạng máy tính.  
-> Sau khi tốt nghiệp, sinh viên có thể làm việc trong các lĩnh vực như phát triển phần mềm nhúng, quản trị hệ thống, kiểm thử phần cứng hoặc kỹ sư hệ thống.  
-> Đây là một ngành học thực tế, có nhiều ứng dụng trong đời sống và công nghiệp hiện đại.
-
----
-
-## 12. Nhận xét về việc sử dụng WordPress
-
-### Gợi ý nội dung nhận xét
-> WordPress là một công cụ mã nguồn mở rất tiện lợi để xây dựng website nhanh chóng.  
-> Ưu điểm là dễ cài đặt, giao diện quản trị đơn giản, có nhiều plugin và theme hỗ trợ.  
-> Khi triển khai bằng Docker, việc cài đặt và di chuyển hệ thống trở nên thuận tiện hơn.  
-> Tuy nhiên, WordPress có thể tiêu tốn tài nguyên tương đối nếu cài nhiều plugin hoặc theme nặng.  
-> Ngoài ra, nếu public website ra Internet thì cần chú ý bảo mật, cập nhật phiên bản và cấu hình quyền truy cập hợp lý.
-
----
-
-## 13. Các hình ảnh cần chụp để nộp bài
-Bạn nên chụp lại:
-- File `docker-compose.yml`
-- Kết quả `docker ps`
-- WordPress chạy thành công
-- phpMyAdmin đăng nhập được
-- Cloudflare Tunnel hoặc subdomain public
-- Bài viết giới thiệu bản thân
-- Bài viết giới thiệu ngành học
-- Phần nhận xét cuối bài
-
----
-
-## 14. Kết luận
-Sau khi hoàn thành các bước trên, bạn sẽ có:
-- 1 hệ thống WordPress chạy bằng Docker trên Ubuntu.
-- 1 cơ sở dữ liệu MariaDB.
-- 1 giao diện quản lý database bằng phpMyAdmin.
-- 1 website public qua Cloudflare Tunnel.
-- 2 bài viết đúng yêu cầu đề bài.
-
----
-
-## 15. Tóm tắt lệnh quan trọng
-
-```bash
-# Cài Docker
-sudo apt update
-sudo apt install -y docker.io docker-compose-plugin
-
-# Tạo thư mục dự án
-mkdir -p ~/wordpress-project
-cd ~/wordpress-project
-
-# Chạy WordPress
-docker compose up -d
-
-# Kiểm tra container
-docker ps
-
-# Kiểm tra dung lượng
-df -h
-lsblk
-
-# Mở rộng LVM nếu cần
-sudo lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
-sudo resize2fs /dev/ubuntu-vg/ubuntu-lv
-
-# Cài cloudflared
-curl -L https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb -o cloudflared.deb
-sudo dpkg -i cloudflared.deb
-
-# Đăng nhập Cloudflare
-cloudflared tunnel login
-```
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/16149548-d72a-48e3-ae0c-bba41cb926ce" />
 
 
 
+## 11. Tạo bài viết thứ nhất: Giới thiệu bản thân
+
+- Vào: Posts → Add Post
+
+<img width="1980" height="1080" alt="image" src="https://github.com/user-attachments/assets/568d8ee7-098f-4918-a7a8-fb7b0b7e154b" />
+
+Tạo bài viết xong
+
+Kiểm tra lại nội dung đã đúng
+
+Nếu muốn, có thể thêm:
+
+- ảnh đại diện bằng Set featured image
+
+- danh mục bằng Categories
+
+Bấm:
+-Publish
+
+Sau khi bấm Publish
+
+WordPress sẽ hỏi xác nhận, bạn bấm tiếp:
+
+Publish lần nữa
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2624084e-ebde-4657-8d57-c3ad216ddf1e" />
+
+- Bấm View Post: Để kiểm tra bài viết có hiển thị đúng trên website public không.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9f7ba978-9169-4dc7-8ac9-967be41a74b9" />
+
+
+- Giới thiệu ngành học yêu thích 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ae29d3bb-fe4a-4088-ab1c-27173e3a539a" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c8951eb2-4a7e-4327-bc34-470cf7a6d350" />
 
 
 
+## 12. Nhận xét 
+
+- Trong quá trình sử dụng, WordPress không quá khó, đặc biệt là khi chỉ dùng để viết bài và quản lý nội dung. Tuy nhiên, lúc cài đặt ban đầu vẫn cần biết một số kiến thức cơ bản về máy chủ, cơ sở dữ liệu và cách cấu hình hệ thống.
+
+- Về công sức triển khai, nếu làm website đơn giản thì không quá phức tạp, nhưng khi kết hợp với Docker, MariaDB, phpMyAdmin và Cloudflare Tunnel thì sẽ mất thêm thời gian để cấu hình và sửa lỗi. Bù lại, sau khi cài xong thì việc sử dụng khá thuận tiện.
+
+- Về tài nguyên máy chủ, WordPress có tiêu tốn RAM và CPU, nhất là khi chạy cùng nhiều dịch vụ khác. Tuy nhiên với một máy chủ cấu hình vừa phải thì mức sử dụng này vẫn chấp nhận được cho mục đích học tập và làm website cá nhân.
 
 
 
