@@ -4,13 +4,6 @@
 
 # Bài tập 03: SỬ DỤNG WORDPRESS ĐỂ TẠO WEB SITE
 
-
-
-
-
-
-# Hướng dẫn làm bài: Sử dụng WordPress để tạo website
-
 ## 1. Mục tiêu bài tập
 Bài tập yêu cầu:
 - Dùng **Docker trên Ubuntu** để chạy 3 service trong file `docker-compose.yml`:
@@ -24,7 +17,7 @@ Bài tập yêu cầu:
   - 1 bài giới thiệu ngành học yêu thích ở TNUT.
 - Viết nhận xét về việc dùng WordPress để tạo website.
 
----
+
 
 ## 2. Chuẩn bị môi trường
 
